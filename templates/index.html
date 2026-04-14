@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Summarizer</title>
+</head>
+<body>
+    <h2>📄 PDF Summarizer</h2>
+
+    <form method="post" enctype="multipart/form-data">
+        <label>Upload PDF:</label><br>
+        <input type="file" name="pdf"><br><br>
+
+        <label>Or paste text:</label><br>
+        <textarea name="text" rows="10" cols="60"></textarea><br><br>
+
+        <button type="submit">Summarize</button>
+    </form>
+
+    <h3>Result:</h3>
+    <pre>{{ result }}</pre>
+</body>
+</html>
